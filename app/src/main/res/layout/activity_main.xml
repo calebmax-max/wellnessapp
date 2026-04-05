@@ -1,0 +1,124 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/main"
+    android:background="#49F2E3"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    tools:context=".MainActivity">
+<!--    Below is a linear layout that holds all our view-->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:padding="20dp"
+        android:orientation="vertical">
+
+<!--Below is a textview-->
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:background="@drawable/shape"
+            android:padding="10dp"
+            android:text="Caleb`s Health and Wellness App"
+            android:textSize="45sp"
+            android:textAlignment="center"
+            android:textStyle="bold"
+            android:textColor="#983"/>
+<!--        Below is an image-->
+        <ImageView
+            android:layout_width="match_parent"
+            android:layout_height="200dp"
+            android:layout_marginTop="15dp"
+            android:src="@drawable/image1"/>
+<!--        Below is button number one-->
+        <Button
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:id="@+id/health_recipes"
+            android:text="Healthy Recipes"
+            android:textSize="20sp"
+            android:textColor="#FFFF"
+
+            android:backgroundTint="@color/_345"
+            android:layout_marginTop="15dp"/>
+<!--        Below is button number two-->
+        <Button
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:id="@+id/nutrition_advice"
+            android:text="Nutrition Advice"
+            android:textSize="20sp"
+            android:textColor="#FFFF"
+            android:backgroundTint="@color/_345"
+            android:layout_marginTop="15dp"/>
+        <!--        Below is button number three-->
+        <Button
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:id="@+id/meditation"
+            android:text="Meditation"
+            android:textColor="#FFFF"
+            android:textSize="20sp"
+            android:backgroundTint="@color/_345"
+            android:layout_marginTop="15dp"/>
+        <!--        Below is button number four-->
+        <Button
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:id="@+id/hydration_alert"
+            android:text="Hydration_Alert"
+            android:textSize="20sp"
+            android:textColor="#FFFF"
+            android:backgroundTint="@color/_345"
+            android:layout_marginTop="15dp"/>
+        <!--        Below is button number five-->
+        <Button
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:id="@+id/start_exercise"
+            android:text="Start_Exercise"
+            android:textSize="20sp"
+            android:textColor="#FFFF"
+            android:backgroundTint="@color/_345"
+            android:layout_marginTop="15dp"/>
+        <!--        Below is button number six-->
+        <Button
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:id="@+id/daily_motivation"
+            android:text="Daily_Motivation"
+            android:textSize="20sp"
+            android:textColor="#FFFF"
+            android:backgroundTint="@color/_345"
+            android:layout_marginTop="15dp"/>
+        <!--        Below is button number seven-->
+        <Button
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:id="@+id/weekly_goals"
+            android:text="Weekly_Goals"
+            android:textSize="20sp"
+            android:textColor="#FFFF"
+            android:backgroundTint="@color/_345"
+            android:layout_marginTop="15dp"/>
+        <!--        Below is button number eight-->
+        <Button
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:id="@+id/check_progress"
+            android:text="Check_Progress"
+            android:textSize="20sp"
+            android:textColor="#FFFF"
+            android:backgroundTint="@color/_345"
+            android:layout_marginTop="15dp"/>
+
+
+
+
+
+    </LinearLayout>
+
+
+</ScrollView>
