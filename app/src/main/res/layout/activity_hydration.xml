@@ -24,6 +24,21 @@
             android:textStyle="bold"
             android:textColor="#1473D1"/>
 
+        <ImageView
+            android:layout_width="match_parent"
+            android:layout_height="300dp"
+            android:src="@drawable/hydration"
+            android:padding="10sp"/>
+        <TextView
+            android:id="@+id/tvHydrationInfo"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="💧 Drink at least 8 glasses of water daily to keep your body healthy and energized.\n\nBenefits of staying hydrated:\n• Improves digestion\n• Keeps your skin glowing\n• Boosts brain performance\n• Prevents headaches\n• Supports weight loss\n\nToday's goal: 8/8 glasses\nKeep going, you're doing great! 💙"
+            android:textSize="18sp"
+            android:textColor="#1565C0"
+            android:lineSpacingExtra="10dp"
+            android:padding="10dp" />
+
     </LinearLayout>
 
 </ScrollView>

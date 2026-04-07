@@ -6,6 +6,7 @@
     android:id="@+id/main"
     android:layout_width="match_parent"
     android:layout_height="match_parent"
+    android:background="#03A9F4"
     tools:context=".NutritionActivity">
 
     <LinearLayout
@@ -22,6 +23,21 @@
             android:textAlignment="center"
             android:textStyle="bold"
             android:textColor="#1473D1"/>
+        <ImageView
+            android:layout_width="match_parent"
+            android:layout_height="300dp"
+            android:src="@drawable/nutrition"
+            android:padding="10sp"/>
+
+        <TextView
+            android:id="@+id/tvNutritionInfo"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="🥗 Good nutrition is the foundation of a healthy lifestyle.\n\nHealthy eating benefits:\n• Gives your body energy\n• Strengthens immunity\n• Supports healthy weight\n• Improves brain function\n• Keeps your heart healthy\n\nDaily Nutrition Tips:\n1. Eat more fruits and vegetables 🍎🥦\n2. Drink enough water 💧\n3. Reduce sugary foods 🍩\n4. Include proteins like eggs, beans, and fish 🍳🐟\n5. Avoid skipping breakfast 🌞\n\nBalanced Meal Guide:\n• 50% vegetables and fruits\n• 25% proteins\n• 25% carbohydrates\n\n✨ Healthy food fuels a healthy mind and body!"
+            android:textSize="18sp"
+            android:textColor="#2E7D32"
+            android:lineSpacingExtra="10dp"
+            android:padding="10dp" />
 
     </LinearLayout>
 

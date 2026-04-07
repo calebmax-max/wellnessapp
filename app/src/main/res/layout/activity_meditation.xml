@@ -6,6 +6,7 @@
     android:id="@+id/main"
     android:layout_width="match_parent"
     android:layout_height="match_parent"
+    android:background="#578"
     tools:context=".MeditationActivity">
 
     <LinearLayout
@@ -22,6 +23,22 @@
             android:textAlignment="center"
             android:textStyle="bold"
             android:textColor="#1473D1"/>
+        <ImageView
+            android:layout_width="match_parent"
+            android:layout_height="200dp"
+            android:src="@drawable/meditation"
+            android:scaleType="center"
+            android:layout_margin="10sp"/>
+
+        <TextView
+            android:id="@+id/tvMeditationInfo"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="🧘 Take a few minutes each day to relax your mind and reduce stress.\n\nMeditation benefits:\n• Reduces anxiety and stress\n• Improves focus and concentration\n• Helps you sleep better\n• Increases self-awareness\n• Promotes emotional health\n\nTry this simple meditation routine:\n1. Sit comfortably in a quiet place\n2. Close your eyes\n3. Take slow deep breaths\n4. Focus on your breathing for 5 minutes\n5. Let go of distracting thoughts\n\nRemember: even 5 minutes daily can make a big difference in your wellness journey 🌿✨"
+            android:textSize="18sp"
+            android:textColor="#4A148C"
+            android:lineSpacingExtra="10dp"
+            android:padding="10dp" />
 
     </LinearLayout>
 

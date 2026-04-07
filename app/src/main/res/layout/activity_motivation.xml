@@ -5,6 +5,7 @@
     android:id="@+id/main"
     android:layout_width="match_parent"
     android:layout_height="match_parent"
+    android:background="#536"
     tools:context=".MotivationActivity">
 
     <LinearLayout
@@ -21,6 +22,20 @@
             android:textAlignment="center"
             android:textStyle="bold"
             android:textColor="#1473D1"/>
+        <ImageView
+            android:layout_width="match_parent"
+            android:layout_height="300dp"
+            android:src="@drawable/motivation"
+            android:padding="10sp"/>
+        <TextView
+            android:id="@+id/tvMotivationInfo"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="🌟 Stay motivated and keep pushing toward your wellness goals every single day.\n\nRemember:\n• Small progress is still progress\n• Consistency beats perfection\n• Your health is your greatest wealth\n• Every workout counts\n• Every glass of water matters\n• Every moment of peace helps\n\nDaily Motivation Tips:\n1. Set small realistic goals\n2. Celebrate every achievement\n3. Stay positive and focused\n4. Never compare your journey with others\n5. Keep showing up for yourself\n\n✨ You are stronger than your excuses.\n💪 Keep going, your future self will thank you!"
+            android:textSize="18sp"
+            android:textColor="#E65100"
+            android:lineSpacingExtra="10dp"
+            android:padding="10dp" />
 
     </LinearLayout>
 
