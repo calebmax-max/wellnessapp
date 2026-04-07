@@ -6,6 +6,7 @@
     android:id="@+id/main"
     android:layout_width="match_parent"
     android:layout_height="match_parent"
+    android:background="#009688"
     tools:context=".ProgressActivity">
 
     <LinearLayout
@@ -22,6 +23,21 @@
             android:textAlignment="center"
             android:textStyle="bold"
             android:textColor="#1473D1"/>
+        <ImageView
+            android:layout_width="match_parent"
+            android:layout_height="300dp"
+            android:src="@drawable/progress"
+            android:padding="10sp"/>
+
+        <TextView
+            android:id="@+id/tvProgressInfo"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="📈 Track your wellness journey and celebrate every step forward.\n\nYour Progress Includes:\n• Daily exercises completed 💪\n• Glasses of water consumed 💧\n• Meditation minutes 🧘\n• Healthy meals eaten 🥗\n• Goals achieved 🌟\n\nWeekly Progress Tips:\n1. Review your completed tasks\n2. Compare this week with last week\n3. Reward yourself for consistency\n4. Identify areas to improve\n5. Stay focused on your goals\n\nProgress Reminder:\n✨ Success is the sum of small efforts repeated every day.\nKeep going, every step matters!"
+            android:textSize="18sp"
+            android:textColor="#6A1B9A"
+            android:lineSpacingExtra="10dp"
+            android:padding="10dp" />
 
     </LinearLayout>
 </ScrollView>

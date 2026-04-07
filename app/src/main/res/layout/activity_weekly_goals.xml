@@ -12,16 +12,33 @@
         android:layout_width="match_parent"
         android:layout_height="match_parent"
         android:orientation="vertical">
+
         <TextView
             android:layout_width="match_parent"
             android:layout_height="wrap_content"
-            android:text="Weekly Goals "
-            android:textSize="32sp"
             android:background="@drawable/shape"
+            android:fontFamily="@font/aclonica"
             android:padding="10dp"
+            android:text="Weekly Goals "
             android:textAlignment="center"
-            android:textStyle="bold"
-            android:textColor="#1473D1"/>
+            android:textColor="#1473D1"
+            android:textSize="32sp"
+            android:textStyle="bold" />
+        <ImageView
+            android:layout_width="match_parent"
+            android:layout_height="300dp"
+            android:padding="10sp"
+            android:src="@drawable/goals"/>
+
+        <TextView
+            android:id="@+id/tvWeeklyGoalsInfo"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="📅 Set weekly wellness goals to stay focused and consistent.\n\nThis Week's Goals:\n• Exercise at least 4 times 💪\n• Drink 8 glasses of water daily 💧\n• Meditate for 10 minutes every day 🧘\n• Eat healthy meals 🥗\n• Sleep at least 8 hours 😴\n\nGoal Setting Tips:\n1. Make goals realistic\n2. Track your progress daily\n3. Stay consistent\n4. Reward yourself after success\n5. Review goals every Sunday\n\n✨ Weekly goals help turn healthy habits into a lifestyle.\nKeep believing in yourself!"
+            android:textSize="18sp"
+            android:textColor="#00897B"
+            android:lineSpacingExtra="10dp"
+            android:padding="10dp" />
 
     </LinearLayout>
 

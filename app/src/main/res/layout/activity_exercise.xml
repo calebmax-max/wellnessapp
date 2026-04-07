@@ -24,6 +24,25 @@
             android:textStyle="bold"
             android:textColor="#1473D1"/>
 
+        <ImageView
+            android:layout_width="match_parent"
+            android:layout_height="250dp"
+            android:src="@drawable/exercise"
+            android:padding="10sp"/>
+
+
+
+        <TextView
+            android:id="@+id/tvExerciseDescription"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Stay fit with these simple wellness exercises:\n\n1. Push-ups\n2. Squats\n3. Jogging\n4. Yoga\n5. Stretching"
+            android:textSize="18sp"
+            android:textColor="#333333"
+            android:lineSpacingExtra="8dp" />
+
+
+
     </LinearLayout>
 
 </ScrollView>
