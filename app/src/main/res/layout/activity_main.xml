@@ -11,7 +11,7 @@
 <!--    Below is a linear layout that holds all our view-->
     <LinearLayout
         android:layout_width="match_parent"
-        android:layout_height="match_parent"
+        android:layout_height="wrap_content"
         android:padding="20dp"
         android:orientation="vertical">
 
@@ -32,13 +32,24 @@
             android:layout_width="match_parent"
             android:layout_height="200dp"
             android:layout_marginTop="15dp"
-            android:src="@drawable/image1"/>
-<!--        Below is button number one-->
+            android:src="@drawable/image1"
+            android:contentDescription="App Logo"/>
+        <com.google.android.gms.ads.AdView
+            android:id="@+id/adView"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            app:adSize="BANNER"
+            app:adUnitId="ca-app-pub-3940256099942544/6300978111"/>
+
+
+
+        <!--        Below is button number one-->
         <Button
             android:layout_width="match_parent"
             android:layout_height="wrap_content"
             android:id="@+id/health_recipes"
             android:text="Healthy Recipes"
+            android:drawableStart="@drawable/recipe"
             android:textSize="20sp"
             android:textColor="#FFFF"
 
@@ -49,17 +60,26 @@
             android:layout_width="match_parent"
             android:layout_height="wrap_content"
             android:id="@+id/nutrition_advice"
+            android:drawableStart="@drawable/meal"
             android:text="Nutrition Advice"
             android:textSize="20sp"
             android:textColor="#FFFF"
             android:backgroundTint="@color/_345"
             android:layout_marginTop="15dp"/>
+
+        <Button
+            android:id="@+id/btnWatchAd"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Watch Ad to Unlock Meditation 🧘"
+            android:layout_marginTop="16dp"/>
         <!--        Below is button number three-->
         <Button
             android:layout_width="match_parent"
             android:layout_height="wrap_content"
             android:id="@+id/meditation"
             android:text="Meditation"
+            android:drawableStart="@drawable/meditation"
             android:textColor="#FFFF"
             android:textSize="20sp"
             android:backgroundTint="@color/_345"
@@ -70,6 +90,7 @@
             android:layout_height="wrap_content"
             android:id="@+id/hydration_alert"
             android:text="Hydration_Alert"
+            android:drawableStart="@drawable/water"
             android:textSize="20sp"
             android:textColor="#FFFF"
             android:backgroundTint="@color/_345"
@@ -80,6 +101,7 @@
             android:layout_height="wrap_content"
             android:id="@+id/start_exercise"
             android:text="Start_Exercise"
+            android:drawableStart="@drawable/exercise"
             android:textSize="20sp"
             android:textColor="#FFFF"
             android:backgroundTint="@color/_345"
@@ -90,6 +112,7 @@
             android:layout_height="wrap_content"
             android:id="@+id/daily_motivation"
             android:text="Daily_Motivation"
+            android:drawableStart="@drawable/reach"
             android:textSize="20sp"
             android:textColor="#FFFF"
             android:backgroundTint="@color/_345"
@@ -98,6 +121,7 @@
         <Button
             android:layout_width="match_parent"
             android:layout_height="wrap_content"
+            android:drawableStart="@drawable/goal"
             android:id="@+id/weekly_goals"
             android:text="Weekly_Goals"
             android:textSize="20sp"
@@ -105,21 +129,27 @@
             android:backgroundTint="@color/_345"
             android:layout_marginTop="15dp"/>
         <!--        Below is button number eight-->
-        <Button
-            android:layout_width="match_parent"
-            android:layout_height="wrap_content"
-            android:id="@+id/check_progress"
-            android:text="Check_Progress"
-            android:textSize="20sp"
-            android:textColor="#FFFF"
-            android:backgroundTint="@color/_345"
-            android:layout_marginTop="15dp"/>
 
-
-
-
+            <Button
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:id="@+id/check_progress"
+                android:text="Check_Progress"
+                android:textSize="20sp"
+                android:drawableStart="@drawable/progress1"
+                android:textColor="#FFFF"
+                android:backgroundTint="@color/_345"
+                android:layout_marginTop="15dp"/>
+            <Button
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:id="@+id/learnmore"
+                android:text="Learn more...."
+                android:textSize="20sp"
+                android:textColor="#FFFF"
+                android:backgroundTint="@color/_345"
+                android:layout_marginTop="15dp"/>
 
     </LinearLayout>
-
 
 </ScrollView>

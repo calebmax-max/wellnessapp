@@ -26,7 +26,7 @@
         <ImageView
             android:layout_width="match_parent"
             android:layout_height="300dp"
-            android:src="@drawable/progress"
+            android:src="@drawable/progress1"
             android:padding="10sp"/>
 
         <TextView
