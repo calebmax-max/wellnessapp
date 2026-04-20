@@ -19,9 +19,6 @@ import com.google.android.gms.ads.interstitial.InterstitialAdLoadCallback
 
 class MainActivity : AppCompatActivity() {
 
-
-
-
     private var mInterstitialAd: InterstitialAd? = null
     private val TAG = "MainActivity"
 
@@ -34,13 +31,10 @@ class MainActivity : AppCompatActivity() {
             val systemBars = insets.getInsets(WindowInsetsCompat.Type.systemBars())
             v.setPadding(systemBars.left, systemBars.top, systemBars.right, systemBars.bottom)
             insets
-
-
-
         }
 
         // Initialize Mobile Ads SDK
-        MobileAds.initialize(this) { initializationStatus ->
+        MobileAds.initialize(this) { 
             Log.d(TAG, "Ads Initialization Complete")
             loadBannerAd()
             loadInterstitialAd()

@@ -38,6 +38,14 @@
             android:textColor="#2E7D32"
             android:lineSpacingExtra="10dp"
             android:padding="10dp" />
+        <Button
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:id="@+id/rewardad"
+            android:text="Get reward"
+            android:textSize="32sp"
+            android:backgroundTint="#9C27B0"/>
+
 
     </LinearLayout>
 

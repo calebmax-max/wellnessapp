@@ -67,13 +67,7 @@
             android:backgroundTint="@color/_345"
             android:layout_marginTop="15dp"/>
 
-        <Button
-            android:id="@+id/btnWatchAd"
-            android:layout_width="match_parent"
-            android:layout_height="wrap_content"
-            android:text="Watch Ad to Unlock Meditation 🧘"
-            android:layout_marginTop="16dp"/>
-        <!--        Below is button number three-->
+
         <Button
             android:layout_width="match_parent"
             android:layout_height="wrap_content"
